@@ -237,7 +237,7 @@ const SettingsTab = ({ projectData, updateProjectData }: SettingsTabProps) => {
             <div className="grid grid-cols-4 gap-3">
               {(['none', 'cinematic', 'scribble', 'film-noir'] as VideoStyleOption[]).map(style => {
                 let imgSrc = '';
-                let altText = style.charAt(0).toUpperCase() + style.slice(1);
+                const altText = style.charAt(0).toUpperCase() + style.slice(1);
                 if (style === 'cinematic') imgSrc = '/lovable-uploads/96cbbf8f-bdb1-4d37-9c62-da1306d5fb96.png';
                 if (style === 'scribble') imgSrc = '/lovable-uploads/4e20f36a-2bff-48d8-b07b-257334e35506.png';
                 if (style === 'film-noir') imgSrc = '/lovable-uploads/96cbbf8f-bdb1-4d37-9c62-da1306d5fb96.png';

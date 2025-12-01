@@ -11,7 +11,7 @@ declare global {
 
 const defaultHandler: MetricHandler = (metric) => {
   if (import.meta.env.DEV) {
-    // eslint-disable-next-line no-console
+
     console.info(`[web-vitals] ${metric.name}`, metric.value, metric);
   }
   if (typeof window !== 'undefined') {

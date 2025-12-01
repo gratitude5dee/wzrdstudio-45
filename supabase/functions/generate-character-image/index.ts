@@ -97,7 +97,7 @@ serve(async (req) => {
       .eq('id', character_id);
 
     // 1. Fetch Character Data and Project Context
-    let query = supabaseClient
+    const query = supabaseClient
       .from('characters')
       .select(`
         name,

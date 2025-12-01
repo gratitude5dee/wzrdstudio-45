@@ -39,7 +39,7 @@ import { StudioEdge } from './edges/StudioEdge';
 import { ConnectionLine } from './edges/ConnectionLine';
 
 import { IconSidebar } from './panels/IconSidebar';
-import { PropertiesPanel } from './panels/PropertiesPanel';
+import { StudioRightPanel } from './panels/StudioRightPanel';
 import { FloatingToolbar } from './toolbar/FloatingToolbar';
 import { NodeContextMenu } from './context-menus/NodeContextMenu';
 import { EdgeContextMenu } from './context-menus/EdgeContextMenu';
@@ -364,7 +364,7 @@ export const StudioComposer = () => {
       </div>
 
         {/* Right Properties Panel */}
-        <PropertiesPanel selectedNode={selectedNode} />
+        <StudioRightPanel />
       </div>
 
       {/* Bottom Bar */}
