@@ -113,7 +113,7 @@ export const useShotStream = (
         performance.measure(measureName, markRef.current);
       } catch (error) {
         if (import.meta.env.DEV) {
-          // eslint-disable-next-line no-console
+
           console.warn('Failed to record performance measure', measureName, error);
         }
       }
